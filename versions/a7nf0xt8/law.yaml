@@ -1,0 +1,16 @@
+schemaVersion: loj/v1alpha4
+law:
+  id: dce95bjpjm
+  title: 教育基本法
+  type: act
+  number: 法律第百二十号
+  promulgatedAt: '2006-12-22'
+  language: ja
+supplements:
+- key: original
+  title: 附　則
+documents:
+- path: main.md
+  parent: main
+- path: supplement.md
+  parent: supplement/original

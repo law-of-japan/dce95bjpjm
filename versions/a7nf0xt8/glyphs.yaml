@@ -1,0 +1,41 @@
+schemaVersion: loj-glyphs/v1alpha3
+revision: a7nf0xt8
+notes:
+- id: g1
+  node: dce95bjpjm/toc
+  offset: 25
+  recorded: ―
+  kind: ambiguous
+  candidates:
+  - ―
+  - —
+  basis: provisional
+  evidence:
+  - source: kanpo
+    locator: 13頁4段 目次 第一章の条の範囲の縦線
+    artifacts:
+    - sha256:fe160a5cc53c1f605437761f45f0cab69193cbf310532ca994112bfe26c24d87
+  - source: egov-law
+    locator: 目次 第一章の条の範囲
+  verification:
+    state: unverified
+    reason: 官報のPDFでは独自の符号を持つ埋め込みフォントの縦線で組まれ、U+2015とU+2014のどちらに当たるかを字形から決められないため、e-Gov法令APIの本文の字（U+2015）を仮に置いた
+- id: g2
+  node: dce95bjpjm/toc
+  offset: 51
+  recorded: ―
+  kind: ambiguous
+  candidates:
+  - ―
+  - —
+  basis: provisional
+  evidence:
+  - source: kanpo
+    locator: 13頁4段 目次 第二章の条の範囲の縦線
+    artifacts:
+    - sha256:fe160a5cc53c1f605437761f45f0cab69193cbf310532ca994112bfe26c24d87
+  - source: egov-law
+    locator: 目次 第二章の条の範囲
+  verification:
+    state: unverified
+    reason: 官報のPDFでは独自の符号を持つ埋め込みフォントの縦線で組まれ、U+2015とU+2014のどちらに当たるかを字形から決められないため、e-Gov法令APIの本文の字（U+2015）を仮に置いた

@@ -1,0 +1,44 @@
+[
+  {
+    "file": "kanpo-20061222-g288-13.pdf",
+    "url": "https://www.kanpo.go.jp/old/20061222/20061222g00288/pdf/20061222g002880013.pdf",
+    "retrieved": "2026-12-30",
+    "sha256": "fe160a5cc53c1f605437761f45f0cab69193cbf310532ca994112bfe26c24d87",
+    "size": 31594
+  },
+  {
+    "file": "kanpo-20061222-g288-14.pdf",
+    "url": "https://www.kanpo.go.jp/old/20061222/20061222g00288/pdf/20061222g002880014.pdf",
+    "retrieved": "2026-12-30",
+    "sha256": "306bfaa5cdc921c9f98714a61d9362df6ba83e64d23caeedb6e993805e23d129",
+    "size": 30388
+  },
+  {
+    "file": "kanpo-20061222-g288-15.pdf",
+    "url": "https://www.kanpo.go.jp/old/20061222/20061222g00288/pdf/20061222g002880015.pdf",
+    "retrieved": "2026-12-30",
+    "sha256": "6ae1338fc9b178c69ca746c7ffd06c7d9dbc0ff0e799d03f26603c370d82f52c",
+    "size": 31941
+  },
+  {
+    "file": "egov-law-data-418AC0000000120-2026-12-31.json",
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/418AC0000000120",
+    "retrieved": "2026-12-31",
+    "sha256": "cb1d7aebb813a3784739f27130f9b47d44feb830dd1d87e14728bed343d74480",
+    "size": 27476
+  },
+  {
+    "file": "egov-law-revisions-418AC0000000120-2026-12-31.json",
+    "url": "https://laws.e-gov.go.jp/api/2/law_revisions/418AC0000000120",
+    "retrieved": "2026-12-31",
+    "sha256": "65854b3ac4f6a0a0be9f7f63747f603d756bdce8a47cadd42a539e0e9ce33465",
+    "size": 892
+  },
+  {
+    "file": "ndl-hourei-0000108415-2026-12-31.html",
+    "url": "https://hourei.ndl.go.jp/simple/detail?lawId=0000108415",
+    "retrieved": "2026-12-31",
+    "sha256": "ab2b1eaf55746e96ef20cc0688fc20e27fdbf526a6edbf69ccb79bfb95730454",
+    "size": 94046
+  }
+]
